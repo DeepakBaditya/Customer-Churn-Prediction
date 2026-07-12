@@ -1,157 +1,273 @@
-📊 Customer Churn Prediction using Machine Learning
-📌 Project Overview
+# 📊 Customer Churn Prediction using Machine Learning
 
-Customer churn is one of the biggest challenges faced by subscription-based businesses. Losing existing customers is often more expensive than acquiring new ones.
+> **An end-to-end Machine Learning project that predicts customer churn using a Scikit-learn Pipeline and deploys predictions through an interactive Streamlit dashboard.**
 
-This project builds an end-to-end Machine Learning pipeline that predicts whether a customer is likely to churn based on their demographic information, account details, and subscribed services.
+---
 
-The final solution is deployed as an interactive Streamlit web application, allowing users to enter customer details and receive real-time churn predictions.
+## 🚀 Live Demo
 
-🎯 Objectives
-Analyze customer churn patterns
-Perform exploratory data analysis (EDA)
-Build a machine learning model to predict churn
-Evaluate model performance using multiple metrics
-Deploy the model using Streamlit
-📂 Dataset
+🔗 **Streamlit App:** *Coming Soon*
 
-Dataset:
+🔗 **GitHub Repository:** *Add your GitHub repository link here*
 
-Telco Customer Churn Dataset
+---
 
-Features include:
+## 📌 Project Overview
 
-Gender
-Senior Citizen
-Partner
-Dependents
-Tenure
-Internet Service
-Contract Type
-Payment Method
-Monthly Charges
-Total Charges
+Customer churn is one of the biggest challenges for subscription-based businesses. Retaining existing customers is often more cost-effective than acquiring new ones.
 
-Target Variable
+This project predicts whether a customer is likely to **churn** or **stay** using machine learning. The complete workflow includes SQL-based data analysis, exploratory data analysis (EDA), feature engineering, model building, evaluation, and deployment with Streamlit.
 
+---
+
+## ✨ Key Features
+
+- 📊 SQL-based data exploration
+- 🧹 Data cleaning & preprocessing
+- 📈 Exploratory Data Analysis (EDA)
+- 🤖 Machine Learning Pipeline
+- 🎯 Logistic Regression Classifier
+- 📉 Model Evaluation
+- 🌐 Interactive Streamlit Dashboard
+- 💾 Model saved using Joblib
+
+---
+
+## 📂 Dataset
+
+**Dataset:** IBM Telco Customer Churn Dataset
+
+### Input Features
+
+- Gender
+- Senior Citizen
+- Partner
+- Dependents
+- Tenure
+- Phone Service
+- Internet Service
+- Contract Type
+- Payment Method
+- Monthly Charges
+- Total Charges
+- Online Services
+
+### Target Variable
+
+```text
 Churn
-🛠 Technologies Used
-Category Tools
-Programming Python
-Database SQLite
-Data Analysis Pandas, NumPy
-Visualization Matplotlib, Seaborn
-Machine Learning Scikit-learn
-Deployment Streamlit
-Model Saving Joblib
-📈 Workflow
+```
+
+---
+
+## 🛠️ Tech Stack
+
+| Category | Technologies |
+|-----------|-------------|
+| Programming | Python |
+| Database | SQLite |
+| Data Analysis | Pandas, NumPy |
+| Visualization | Matplotlib, Seaborn |
+| Machine Learning | Scikit-learn |
+| Deployment | Streamlit |
+| Model Serialization | Joblib |
+
+---
+
+## 📈 Project Workflow
+
+```text
 CSV Dataset
-│
-▼
+      │
+      ▼
 SQLite Database
-│
-▼
-SQL Queries
-│
-▼
-EDA
-│
-▼
+      │
+      ▼
+SQL Analysis
+      │
+      ▼
+Exploratory Data Analysis
+      │
+      ▼
 Data Cleaning
-│
-▼
+      │
+      ▼
 Feature Engineering
-│
-▼
+      │
+      ▼
 Machine Learning Pipeline
-│
-▼
+      │
+      ▼
 Logistic Regression
-│
-▼
+      │
+      ▼
 Model Evaluation
-│
-▼
-Save Pipeline
-│
-▼
+      │
+      ▼
 Streamlit Dashboard
-🔍 Exploratory Data Analysis
+```
 
-Some important findings:
+---
 
-Month-to-Month customers have the highest churn.
-New customers are more likely to churn.
-Customers paying through Electronic Check churn more frequently.
-Higher monthly charges show a higher tendency toward churn.
-The dataset is imbalanced.
-🤖 Machine Learning
+# 📊 Exploratory Data Analysis
 
-Models Tested
+The analysis revealed several important business insights:
 
-Logistic Regression
-Random Forest Classifier
+✅ Month-to-Month customers have the highest churn rate.
 
-Final Model
+✅ New customers are more likely to leave than long-term customers.
 
-Logistic Regression Pipeline
+✅ Customers using Electronic Check tend to churn more frequently.
 
-Reason:
+✅ Higher monthly charges are associated with a greater likelihood of churn.
 
-Higher Recall
-Better F1 Score
-Better overall performance for churn detection
-📊 Model Performance
-Metric Score
-Accuracy 80.03%
-Precision 64%
-Recall 57%
-F1 Score 60%
-📷 Screenshots
-Dashboard
-screenshots/dashboard.png
-Prediction
-screenshots/prediction_churn.png
-Confusion Matrix
-screenshots/confusion_matrix.png
-Feature Importance
-screenshots/feature_importance.png
-🚀 How to Run
+✅ The dataset is imbalanced, making Precision and Recall important evaluation metrics.
+
+---
+
+# 🤖 Machine Learning Models
+
+### Models Evaluated
+
+- Logistic Regression
+- Random Forest Classifier
+
+### Selected Model
+
+✅ Logistic Regression Pipeline
+
+### Why Logistic Regression?
+
+Although Random Forest was tested, Logistic Regression achieved:
+
+- Higher Recall
+- Better F1-Score
+- Better overall churn detection
+
+making it the preferred model for this business problem.
+
+---
+
+# 📊 Model Performance
+
+| Metric | Value |
+|---------|------:|
+| Accuracy | **80.03%** |
+| Precision | **64%** |
+| Recall | **57%** |
+| F1 Score | **60%** |
+
+---
+
+# 🖼️ Application Preview
+
+## 📊 Dashboard
+
+![Dashboard](screenshots/dashboard.png)
+
+---
+
+## 🔍 Prediction Result
+
+![Prediction](screenshots/prediction_churn.png)
+
+---
+
+## 📉 Confusion Matrix
+
+![Confusion Matrix](screenshots/confusion_matrix.png)
+
+---
+
+## 📈 Feature Importance
+
+![Feature Importance](screenshots/feature_importance.png)
+
+---
+
+# 🚀 Installation
 
 Clone the repository
 
-git clone YOUR_GITHUB_LINK
+```bash
+git clone https://github.com/yourusername/customer-churn-prediction.git
+```
+
+Move into the project directory
+
+```bash
+cd customer-churn-prediction
+```
 
 Install dependencies
 
+```bash
 pip install -r requirements.txt
+```
 
-Run
+Run the application
 
+```bash
 streamlit run app.py
-📁 Project Structure
-Customer-Churn-Prediction
+```
+
+---
+
+# 📁 Project Structure
+
+```text
+Customer-Churn-Prediction/
 │
 ├── app.py
 ├── Customer_Churn_Prediction.ipynb
 ├── churn_pipeline.pkl
 ├── requirements.txt
 ├── README.md
-└── screenshots/
-📚 Skills Demonstrated
-SQL
-Data Cleaning
-Exploratory Data Analysis
-Feature Engineering
-Machine Learning
-Pipeline Creation
-Logistic Regression
-Model Evaluation
-Streamlit Deployment
-GitHub Project Documentation
-Future Improvements
-Hyperparameter tuning
-XGBoost implementation
-SHAP explainability
-Cloud deployment
-Real-time database integration
+├── screenshots/
+│   ├── dashboard.png
+│   ├── prediction_churn.png
+│   ├── confusion_matrix.png
+│   └── feature_importance.png
+└── .gitignore
+```
+
+---
+
+# 💡 Skills Demonstrated
+
+- SQL Queries
+- Data Cleaning
+- Exploratory Data Analysis
+- Feature Engineering
+- Machine Learning
+- Scikit-learn Pipeline
+- Logistic Regression
+- Model Evaluation
+- Streamlit Deployment
+- Git & GitHub
+
+---
+
+# 🔮 Future Improvements
+
+- Hyperparameter Tuning
+- SHAP Explainability
+- XGBoost Model
+- Cloud Deployment
+- Real-Time Database Integration
+- Customer Risk Dashboard
+
+---
+
+# 👨‍💻 About Me
+
+**Deepak Baditya**
+
+Aspiring Data Scientist passionate about solving business problems using Machine Learning, SQL, and Python.
+
+- 💼 LinkedIn: *Add your LinkedIn URL*
+- 💻 GitHub: *Add your GitHub URL*
+
+---
+
+## ⭐ If you found this project useful, consider giving it a star!
