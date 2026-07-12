@@ -4,14 +4,6 @@
 
 ---
 
-## 🚀 Live Demo
-
-🔗 **Streamlit App:** *Coming Soon*
-
-🔗 **GitHub Repository:** *Add your GitHub repository link here*
-
----
-
 ## 📌 Project Overview
 
 Customer churn is one of the biggest challenges for subscription-based businesses. Retaining existing customers is often more cost-effective than acquiring new ones.
@@ -265,8 +257,8 @@ Customer-Churn-Prediction/
 
 Aspiring Data Scientist passionate about solving business problems using Machine Learning, SQL, and Python.
 
-- 💼 LinkedIn: *Add your LinkedIn URL*
-- 💻 GitHub: *Add your GitHub URL*
+- 💼 LinkedIn: *https://www.linkedin.com/in/deepakbaditya/*
+- 💻 GitHub: *https://github.com/DeepakBaditya*
 
 ---
 
